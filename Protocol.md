@@ -1,7 +1,7 @@
 
 The Device manager and authorization the Client, uses 6608 TCP port  
 Format package:  
-$$dc<size package><data package>#  
+$$dc\<size package\>\<data package\>#  
   
 from $$dc - marker start package  
 \# - marker end package  
