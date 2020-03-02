@@ -8,10 +8,10 @@ from $$dc - marker start package
 \<size package\> - size: 4 char, starting with the leading zero (example: 0001)  
 \<data package\> - String, starting with a comma (**,**)   
 
-### Structure the data package 
-Step 1:
-In Server :
-,\<id package\>,V101,\<id device\>,\<not info(empty)\>,\<current date and time\>,
-In client (message OK):
-,\<id package\>,C100,\<id device\>,\<not info(empty)\>,\<current date and time\>,V101,\<id device\>,0,1,2,
+### Structure the data package  
+Step 1:  
+In Server :  
+,\<id package\>,V101,\<id device\>,\<not info(empty)\>,\<current date and time\>,  
+In client (message OK):  
+,\<id package\>,C100,\<id device\>,\<not info(empty)\>,\<current date and time\>,V101,\<id device\>,0,1,2,  
 
