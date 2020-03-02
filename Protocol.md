@@ -18,6 +18,7 @@ In client (message OK):
 Step 2:
 
 
+Query primary The Video stream:
+In client:
 
-Step 4:
 
